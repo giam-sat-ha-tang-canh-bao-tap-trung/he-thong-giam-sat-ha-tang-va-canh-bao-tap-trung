@@ -1,0 +1,31 @@
+# Bí mật
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Terraform, Ansible
+.terraform/
+*.tfstate*
+*.tfvars
+*.retry
+
+# Dữ liệu, log, IDE
+data/
+logs/
+*.log
+.vscode/
+.idea/
+.DS_Store
